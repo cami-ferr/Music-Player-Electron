@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    justify-content: center;  /* centro horizontal */
+    align-items: center;      /* centro vertical */
+    background: transparent;      /* opcional */
+}
+
+button{
+    -webkit-app-region: no-drag;
+}
+
+.botao{
+    all: unset;
+    cursor: pointer;
+    position: absolute;
+    color: rgba(130, 130, 130, 0.80);
+}
+
+.mais.botao{
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+}
+
+.menos.botao{
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+}
+
+.proxima.botao{
+    font-size: 24px;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.anterior.botao{
+    font-size: 24px;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.play.botao{
+    font-size: 28px;
+}
+
+.disco2 .botao i{
+    font-size: 28px;
+}
+
+.botao.desativado {
+    opacity: 0.3;
+    cursor: default;
+}
+
+/* BARRA DE PROGRESSO */
+.barra-container {
+    width: 90%;
+    margin: 10px auto 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #b4b4b4;
+    font-size: 12px;
+}
+
+.barra-progresso {
+    position: relative;
+    flex: 1;
+    height: 4px;
+    background: #c2c2c2;
+    margin: 0 10px;
+    border-radius: 4px;
+}
+
+.progresso {
+    height: 4px;
+    background: #ff69b4; 
+    width: 0%;
+    border-radius: 4px;
+}
+
+.bolinha {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 12px;
+    height: 12px;
+    background: white;
+    border-radius: 50%;
+    left: 0%;
+    cursor: pointer;
+}
+
+.bolinha:hover {
+    width: 12px;
+    height: 12px;
+    transform: translate(-50%, -50%) scale(1.2);
+}
